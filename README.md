@@ -248,7 +248,7 @@ Through this project, I explored:
 
 ## Future Improvements
 
-Some possible extensions include:
+Some possible extensions includes:
 
 - Adding eye detection using Haar Cascade classifiers.
 - Comparing Haar Cascade with deep learning-based face detectors.
